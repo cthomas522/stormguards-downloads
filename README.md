@@ -1,6 +1,6 @@
 # Stormguards Downloads
 
-Getestete Fassungen der Stormguards-Apps. Stormguards Erste Hilfe lädt sie unter „Tools“ von hier und prüft jede Datei gegen ihre SHA-256-Prüfsumme (`<Datei>.sha256`).
+Getestete Fassungen der Stormguards-Apps. Stormguards Erste Hilfe lädt sie unter „Tools“ von hier und startet nur Dateien, die zu ihrem signierten Manifest (`<Datei>.sig`) passen. Die Signatur prüft Erste Hilfe mit einem fest eingebauten öffentlichen Schlüssel; `<Datei>.sha256` dient nur zum Nachsehen.
 
 | App | Datei | Zweck |
 | --- | --- | --- |
